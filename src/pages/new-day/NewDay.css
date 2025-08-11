@@ -1,0 +1,13 @@
+.new-day-form {
+    padding: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.new-day-form .form-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
